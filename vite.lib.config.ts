@@ -53,7 +53,9 @@ export default defineConfig({
     },
     // One combined stylesheet instead of per-chunk CSS.
     cssCodeSplit: false,
-    sourcemap: true,
+    // Clinic fork: the vendored dist is committed for a reproducible file:
+    // dependency; source maps would add 13 MB to the repository.
+    sourcemap: false,
     outDir: 'dist',
     emptyOutDir: true,
     rollupOptions: {

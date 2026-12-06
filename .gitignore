@@ -8,8 +8,9 @@ yarn-error.log*
 pnpm-debug.log*
 
 # === Build output ===
+# The clinic fork commits dist/ so the file: dependency works after a fresh
+# install without rebuilding the vendored package.
 build/
-dist/
 out/
 
 # === Env files ===
