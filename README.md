@@ -22,6 +22,8 @@ An interactive, SVG-based **dental odontogram (dental chart) editor** for **Reac
 📚 **API docs:** https://zoliqua.github.io/React-Advanced-Odontogram/ \
 🅰️ **Angular version:** an official Angular port, [Angular Advanced Odontogram](https://github.com/ZoliQua/Angular-Advanced-Odontogram) (`angular-advanced-odontogram` on npm), is available — JSON and FHIR R4 exports round-trip between the two libraries.
 
+> **Clinic fork:** the [`clinic` branch](https://github.com/nathanielvarona/React-Advanced-Odontogram/tree/clinic) adds a primary-dentition view and isolated per-instance chart state. Install it from GitHub as `github:nathanielvarona/React-Advanced-Odontogram#clinic`; see [`FORK.md`](FORK.md) for the public API additions.
+
 ![Odontogram editor preview](https://raw.githubusercontent.com/ZoliQua/React-Advanced-Odontogram/main/lang/screenshot_en_odontogram.png)
 
 ---

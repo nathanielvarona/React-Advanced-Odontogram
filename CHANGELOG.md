@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Clinic fork: primary dentition and isolated per-instance charts.** The `clinic` branch adds
+  `setDentitionView()` and `applyDentitionVisibility()`, which map primary FDI 51–85 onto the engine's
+  existing preset slots, seed unhidden slots with the deciduous tooth selection, and hide slots outside
+  the selected dentition or visible subset without marking them missing. It also adds an optional
+  `instanceId` to `OdontogramProvider` and the imperative API so two mounted charts keep separate
+  clinical state; omitted ids still target the default instance, so the existing single-chart API is
+  unchanged. Session and presentation settings remain shared. See `FORK.md` for the fork's public
+  additions and remaining limitation. This fork is installed from GitHub and is not published to npm.
+
 ### Fixed
 
 - **Periodontal staging: tooth loss due to periodontitis of 1-4 teeth now gives at least stage III.** The derivation used
