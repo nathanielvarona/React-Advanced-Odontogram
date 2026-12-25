@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Primary dentition view.** `setDentitionView()` and `applyDentitionVisibility()` select the engine's
+  existing 11–15/21–25/31–35/41–45 preset slots as a primary (deciduous) view. Primary FDI 51–85 maps
+  onto those slots; unhidden slots are seeded with the `milktooth` selection and slots outside the
+  selected dentition or visible subset are hidden, not marked missing. Existing charted selections are
+  never overwritten. The `Dentition` and `DentitionView` types are exported.
+- **Isolated chart instances.** `OdontogramProvider` accepts an optional `instanceId` (default
+  `"default"`), and `initOdontogram`, `destroyOdontogram`, `getStatusChart`, `importStatus`,
+  `setDentitionView` and `applyDentitionVisibility` accept the matching optional id. Two mounted charts
+  keep separate clinical state; omitted ids still target the default instance, so the single-chart API
+  is unchanged. Session and presentation settings remain shared.
+
 ### Fixed
 
 - **Periodontal staging: tooth loss due to periodontitis of 1-4 teeth now gives at least stage III.** The derivation used
